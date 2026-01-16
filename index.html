@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delicious Bites - Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🍽️</span>
+                <span class="logo-text">Delicious Bites</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Delicious Bites</h1>
+            <p class="hero-subtitle">Experience the finest flavors from around the world</p>
+            <button class="cta-button" onclick="scrollToSection('menu')">View Menu</button>
+        </div>
+        <div class="hero-image">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-subtitle">Delicious dishes made with love and fresh ingredients</p>
+            
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizer">Appetizers</button>
+                <button class="filter-btn" data-filter="main">Main Course</button>
+                <button class="filter-btn" data-filter="dessert">Desserts</button>
+                <button class="filter-btn" data-filter="drink">Drinks</button>
+            </div>
+
+            <div class="menu-grid">
+                <div class="menu-item" data-category="appetizer">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #ff6b6b, #ff8e8e);">
+                        <span class="item-emoji">🥗</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Fresh Garden Salad</h3>
+                        <p>Mixed greens, cherry tomatoes, cucumber, and house dressing</p>
+                        <span class="price">$8.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizer">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #4ecdc4, #6edcd4);">
+                        <span class="item-emoji">🍤</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Shrimp Cocktail</h3>
+                        <p>Fresh shrimp with tangy cocktail sauce</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="main">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #ffa726, #ffb74d);">
+                        <span class="item-emoji">🍕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Margherita Pizza</h3>
+                        <p>Classic pizza with fresh mozzarella, basil, and tomato sauce</p>
+                        <span class="price">$14.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="main">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #ab47bc, #ba68c8);">
+                        <span class="item-emoji">🍝</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Spaghetti Carbonara</h3>
+                        <p>Creamy pasta with bacon, eggs, and parmesan cheese</p>
+                        <span class="price">$16.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="main">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #ef5350, #f06292);">
+                        <span class="item-emoji">🥩</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Grilled Steak</h3>
+                        <p>Premium cut with roasted vegetables and mashed potatoes</p>
+                        <span class="price">$24.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="main">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #26a69a, #4db6ac);">
+                        <span class="item-emoji">🍣</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Salmon Sushi Platter</h3>
+                        <p>Fresh salmon sushi with wasabi and soy sauce</p>
+                        <span class="price">$18.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="dessert">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #ff7043, #ff8a65);">
+                        <span class="item-emoji">🍰</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Chocolate Cake</h3>
+                        <p>Rich chocolate cake with vanilla ice cream</p>
+                        <span class="price">$7.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="dessert">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #ec407a, #f48fb1);">
+                        <span class="item-emoji">🍨</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Ice Cream Sundae</h3>
+                        <p>Three scoops with hot fudge and whipped cream</p>
+                        <span class="price">$6.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="drink">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #42a5f5, #64b5f6);">
+                        <span class="item-emoji">🥤</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Fresh Lemonade</h3>
+                        <p>Homemade lemonade with fresh mint</p>
+                        <span class="price">$4.99</span>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="drink">
+                    <div class="menu-item-image" style="background: linear-gradient(135deg, #66bb6a, #81c784);">
+                        <span class="item-emoji">☕</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Espresso</h3>
+                        <p>Rich Italian espresso</p>
+                        <span class="price">$3.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About Us</h2>
+                    <p>Welcome to Delicious Bites, where culinary excellence meets warm hospitality. We've been serving our community for over 10 years, creating memorable dining experiences with every dish.</p>
+                    <p>Our chefs use only the freshest ingredients, sourced locally whenever possible. We believe in creating dishes that not only taste amazing but also tell a story.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <span class="feature-icon">👨‍🍳</span>
+                            <h4>Expert Chefs</h4>
+                            <p>Years of culinary experience</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">🌱</span>
+                            <h4>Fresh Ingredients</h4>
+                            <p>Locally sourced produce</p>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">❤️</span>
+                            <h4>Made with Love</h4>
+                            <p>Every dish is crafted with care</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span class="image-emoji">🍽️</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">We'd love to hear from you!</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Food Street, City, State 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">✉️</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@deliciousbites.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">🕒</span>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon-Sun: 11:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Delicious Bites. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">🐦</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
